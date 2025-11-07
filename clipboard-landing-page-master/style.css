@@ -1,0 +1,369 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;600&display=swap');
+
+:root{
+    --Green-500-: hsl(171, 66%, 44%);
+    --Blue-100-: hsl(233, 100%, 69%);
+    --Gray-700-: hsl(210, 10%, 33%);
+    --Gray-500-: hsl(201, 11%, 66%);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(/images/bg-header-desktop.png);
+    background-repeat: no-repeat;
+    font-family: "Bai Jamjuree", sans-serif;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+}
+/* START OF  HEADING ONE CSS */
+.logo img{
+    width: 100px;
+}
+.heading-1{
+
+    text-align: center;
+    line-height: 1.5;
+    width: 500px;
+    margin-bottom: 30px;
+}
+.heading-1 h1{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: var(--Gray-700-);
+
+}
+.heading-1 p{
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--Gray-500-);
+    margin-bottom: 20px;
+}
+.btn-ios{
+    color: white;
+    background-color: var(--Green-500-) ;
+    box-shadow: 3px 6px 6px hsl(0deg 0% 0% / 0.41) ;
+    border: none;
+    border-radius: 20px;
+    
+    padding: 10px 25px 10px 25px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+.btn-mac{
+     color: white;
+    background-color: var(--Blue-100-) ;
+    box-shadow: 3px 6px 6px hsl(0deg 0% 0% / 0.41) ;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 25px 10px 25px;
+    cursor: pointer;
+}
+.btn-ios:hover{
+    background-color: hsla(171, 66%, 44%, 0.5);
+}
+.btn-mac:hover{
+    background-color: hsl(233, 100%, 69%, 0.5);
+}
+/* END OF HEADING O CSS */
+
+/* START OF HEADING TWO */
+.heading-2{
+    line-height: 1.5;
+    margin-top: 50px;
+    text-align: center;
+    width: 500px;
+}
+.heading-2 h1{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: var(--Gray-700-);
+}
+.heading-2 p{
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--Gray-500-);
+    margin-bottom: 20px;
+}
+/* END OF HEADING 2 */
+
+.heading-3{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+.heading-3-img{
+    position: relative;
+    top: 20px;
+    right: 120px;
+}
+.heading-3-img img{
+    width: 500px;
+}
+.heading-3-text{
+    line-height: 1.5;
+    width: 350px;
+    margin-right: 150px;
+    margin-bottom: 20px;
+    
+}
+.heading-3-text h2{
+    color: var(--Gray-700-);
+    margin-bottom: 10px;
+
+
+}
+.heading-3-text p{
+    color: var(--Gray-500-);
+    font-weight: 400;
+     margin-bottom: 10px;
+}
+
+
+.heading-4{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     line-height: 1.5;
+    margin-top: 100px;
+    gap: 70px;
+   
+}
+.heading-4-text{
+    text-align: center;
+    width: 500px; 
+}
+
+.heading-4 h1{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: var(--Gray-700-);
+}
+.heading-4 p{
+    font-size: 14px;
+    color: var(--Gray-500-);
+    font-weight: 400;
+     margin-bottom: 10px;
+}
+.heading-4 img{
+    width: 700px;
+}
+
+.heading-5{
+    text-align: center;
+}
+.heading-5-text h1{
+     font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: var(--Gray-700-);
+}
+.heading-5-text p{
+    font-size: 14px;
+    color: var(--Gray-500-);
+    font-weight: 400;
+     margin-bottom: 10px;
+}
+
+.boxes{
+   
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+   padding: 00px;
+}
+.box{
+    width: 300px;
+    margin: 15px;
+}
+.box img{
+    width: 30px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.box h3{
+    font-size: 15px;
+    color: var(--Gray-700-);
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.box p{
+    font-size: 12px;
+    line-height: 2;
+    color: var(--Gray-500-);
+}
+
+
+.heading-6{
+    margin-top: 100px;
+    margin-bottom: 50px;
+    display: flex;
+    width: 90%;
+    justify-content: space-around;
+    gap: 30px;
+
+}
+.heading-6 img{
+    width: 100px;
+    object-fit: contain ;
+}
+
+.heading-7{
+    text-align: center;
+    line-height: 1.5;
+    width: 500px;
+    margin-bottom: 100px;
+}
+.heading-7 h1{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: var(--Gray-700-);
+}
+.heading-7 p{
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--Gray-500-);
+    margin-bottom: 20px;
+}
+
+footer{
+    background-color: hsla(201, 11%, 66%, 0.1) ;
+    display: flex;
+   justify-content: space-evenly;
+    gap: 20px;
+    align-items: center;
+    padding:15px;
+    width: 100%;
+    cursor: pointer;
+}
+.footer-info p{
+    color: var(--Gray-700-);
+    font-size: 15px;
+}
+footer .logo img{
+    width: 50px;
+}
+.footer-logo{
+    display: flex;
+    gap: 10px;
+}
+.footer-logo img {
+    width: 30px;
+    margin: 0 10px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+}
+
+.footer-logo img:hover {
+    transform: scale(1.1); 
+    filter: 
+        brightness(0) saturate(100%)  invert(57%) sepia(38%)  saturate(1194%)  hue-rotate(124deg)brightness(95%) contrast(87%);
+}
+.footer-info p:hover
+{
+    color: var(--Green-500-);
+}
+
+@media screen and (max-width: 765px) {
+    .heading-1{
+    text-align: center;
+    line-height: 1.5;
+    width: 300px;
+    margin-bottom: 30px;
+}
+
+    .btn-ios{
+        margin-bottom: 20px;
+    }
+
+    .heading-2{
+    text-align: center;
+    line-height: 1.5;
+    width: 300px;
+    margin-bottom: 30px; 
+    }
+
+    .heading-3{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+    .heading-3-img{
+    position: relative;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+    .heading-3-img img{
+    width: 300px;
+}
+    .heading-3-text{
+    margin-top: 20px;
+    line-height: 1.5;
+    text-align: center;
+    width: 300px;
+    margin-left: 150px; 
+}
+   .heading-4-text{
+    text-align: center;
+    width: 300px; 
+} 
+
+    .heading-4 img{
+    width: 300px;
+}
+    .heading-5{
+    margin:40px;
+    width: 300px;
+    text-align: center;
+}
+.boxes{
+   
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    gap: 10px;
+   padding: 00px;
+}
+.heading-6{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+
+}
+.heading-7{
+    width: 300px;
+    margin-bottom: 100px;
+}
+footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+   
+}
+
+.footer-info p{
+    color: var(--Gray-700-);
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+}
